@@ -1,0 +1,34 @@
+service,help_url,note
+Disney+,https://help.disneyplus.com/article/disneyplus-cancel,US article id inferred from regional variants (disneyplus-en-es-cancel); confirm on read
+Peacock,https://www.peacocktv.com/help/article/cancellation,site search
+Sling TV,https://www.sling.com/help/en/account-questions/account-changes/pause-cancel-subscription,site search
+YouTube TV,https://support.google.com/youtubetv/answer/7129668?hl=en&co=GENIE.Platform%3DDesktop,site search
+Starz,https://support.starz.com/en_us/how-do-i-cancel-my-starz-subscription-SJdqfEWyo,site search
+SiriusXM,https://www.siriusxm.com/help/manage-or-cancel-service,site search
+Criterion Channel,https://www.criterionchannel.com/contact/support,support page with "How do I cancel my subscription?" topic
+Hinge,https://help.hinge.co/hc/en-us/articles/36311108859411-Adjusting-or-Canceling-Your-Subscription,Zendesk search API
+NordVPN,https://support.nordvpn.com/hc/en-us/articles/19556844985489-How-to-cancel-auto-renewal-for-your-NordVPN-subscription,Zendesk search API
+Scribd Everand,https://support.scribd.com/hc/en-us/articles/210134046-How-to-cancel-your-Scribd-subscription,Zendesk search API
+Xfinity,https://www.xfinity.com/cancel,site search
+Verizon Fios,https://www.verizon.com/support/residential/account/manage-service/cancel,site search
+AT&T Internet,https://www.att.com/support/article/my-account/KM1009500/,site search
+Walmart+,https://www.walmart.com/help/article/manage-walmart-membership/126c9a990a944c3abd8531de52a87440,site search
+Sam's Club,https://help.samsclub.com/app/answers/detail/a_id/2563/~/how-to-cancel-sams-club-membership,site search
+ADT,https://help.adt.com/cancel-your-account,site search
+Life Time,https://my.lifetime.life/faq/membership/membership-changes/how-do-i-cancel-my-membership.html,site search
+Peloton,https://support.onepeloton.com/s/article/Peloton-Membership-How-to-Manage-Your-All-Access-Membership?language=en_US,site search
+Apple Music,https://support.apple.com/en-us/118399,site search
+Google One,https://support.google.com/googleone/answer/9056360?hl=en&co=GENIE.Platform%3DDesktop,site search
+Microsoft 365,https://support.microsoft.com/en-us/accounts-billing/subscriptions/cancel-a-microsoft-365-subscription,site search
+LinkedIn Premium,https://www.linkedin.com/help/linkedin/answer/a545578,site search
+Boston Globe,https://customerservice.bostonglobe.com/hc/en-us/articles/360020449212-How-do-I-cancel-my-Boston-Globe-subscription,site search
+Ancestry,https://support.ancestry.com/s/article/Canceling-a-Subscription?language=en_US,site search
+Consumer Reports,https://www.consumerreports.org/member-support/,site search (member support page)
+PlayStation Plus,https://www.playstation.com/en-us/support/subscriptions/cancel-playstation-plus/,site search
+Norton 360,https://support.norton.com/sp/en/us/home/current/solutions/kb20090818144126EN,site search
+McAfee,https://www.mcafee.com/support/articles/en_US/Knowledge/000001781,site search
+Match,https://help.match.com/hc/en-us/articles/6077124196891-Canceling-a-Match-Subscription,site search
+Noom,https://www.noom.com/support/faqs/subscription-and-billing/2025/10/how-to-cancel-your-noom-subscription-or-trial/,site search
+Zoom,https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0066687,site search
+Duolingo,https://www.duolingo.com/help/cancel-my-super-duolingo-subscription,site search
+Vivint,https://support.vivint.com/article/Policy-Cancellation,site search

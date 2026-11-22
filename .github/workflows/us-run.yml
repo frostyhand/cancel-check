@@ -1,0 +1,78 @@
+# Runs the Cancel Check scan from a US network (GitHub-hosted runners), started by hand.
+# Each shard first checks its own vantage point and stops if it is not in the US.
+# Coded results come back as an artifact; nothing is committed.
+name: US run
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: us-run
+  cancel-in-progress: false
+
+env:
+  PYTHONUNBUFFERED: "1"
+
+jobs:
+  fetch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
+      - name: Vantage point
+        run: python study/vantage.py results/us/vantage-${{ matrix.shard }}.json
+      - name: Fetch shard
+        run: python study/fetch.py --out results/us --shard ${{ matrix.shard }}/4 --render
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shard-${{ matrix.shard }}
+          path: results/us/
+          retention-days: 30
+
+  code:
+    needs: fetch
+    if: always()
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: shard-*
+          path: shards
+      - name: Merge and code
+        run: |
+          mkdir -p results/us/{help,robots,terms}
+          for d in shards/*; do
+            cat "$d/services.jsonl" >> results/us/services.jsonl
+            for s in help robots terms; do cp -r "$d/$s/." "results/us/$s/" 2>/dev/null || true; done
+            cp "$d"/vantage-*.json results/us/ 2>/dev/null || true
+          done
+          python study/classify.py results/us data/hand-check.csv
+          python study/summarise.py results/us > results/us/summary.md
+      - uses: actions/upload-artifact@v4
+        with:
+          name: us-coded
+          path: |
+            results/us/classified.csv
+            results/us/summary.md
+            results/us/services.jsonl
+            results/us/vantage-*.json
+          retention-days: 90

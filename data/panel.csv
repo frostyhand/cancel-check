@@ -1,0 +1,161 @@
+service,category,site,help_host,help_seed
+Netflix,video,netflix.com,help.netflix.com,https://help.netflix.com/en/node/407
+Hulu,video,hulu.com,help.hulu.com,https://help.hulu.com/article/hulu-how-to-cancel
+Disney+,video,disneyplus.com,help.disneyplus.com,https://help.disneyplus.com/article/disneyplus-cancel-subscription
+HBO Max,video,hbomax.com,help.hbomax.com,https://help.hbomax.com/us/Answer/Detail/000001191
+Peacock,video,peacocktv.com,www.peacocktv.com,https://www.peacocktv.com/help/article/how-do-i-cancel-my-subscription
+Paramount+,video,paramountplus.com,help.paramountplus.com,https://help.paramountplus.com/s/article/PD-How-do-I-cancel-my-subscription
+Apple TV,video,apple.com,support.apple.com,https://support.apple.com/en-us/118428
+YouTube TV,video,youtube.com,support.google.com,https://support.google.com/youtubetv/answer/7128693
+YouTube Premium,video,youtube.com,support.google.com,https://support.google.com/youtube/answer/6308278
+Sling TV,video,sling.com,www.sling.com,https://www.sling.com/help/en/account-questions/cancel-account
+Fubo,video,fubo.tv,support.fubo.tv,https://support.fubo.tv/hc/en-us/articles/115005590443-How-do-I-cancel-my-subscription
+Philo,video,philo.com,help.philo.com,https://help.philo.com/hc/en-us/articles/360000540888-How-do-I-cancel-my-subscription
+Starz,video,starz.com,support.starz.com,https://support.starz.com/hc/en-us/articles/115004405606-How-do-I-cancel-my-STARZ-subscription
+MGM+,video,mgmplus.com,help.mgmplus.com,https://help.mgmplus.com/hc/en-us/articles/360061134451-How-do-I-cancel-my-subscription
+AMC+,video,amcplus.com,support.amcplus.com,https://support.amcplus.com/hc/en-us/articles/360051316072-How-do-I-cancel-my-AMC-subscription
+BritBox,video,britbox.com,help.britbox.com,https://help.britbox.com/hc/en-us/articles/360036123432-How-do-I-cancel-my-subscription
+Crunchyroll,video,crunchyroll.com,help.crunchyroll.com,https://help.crunchyroll.com/hc/en-us/articles/360041768471-How-do-I-cancel-my-membership
+ESPN,video,espn.com,support.espn.com,https://support.espn.com/hc/en-us/articles/360000966491-Cancel-Subscription
+DirecTV Stream,video,directv.com,www.directv.com,https://www.directv.com/support/article/KM1046470
+Discovery+,video,discoveryplus.com,help.discoveryplus.com,https://help.discoveryplus.com/hc/en-us/articles/360054620353-How-do-I-cancel-my-subscription
+Shudder,video,shudder.com,support.shudder.com,https://support.shudder.com/hc/en-us/articles/115003429488-How-do-I-cancel-my-membership
+CuriosityStream,video,curiositystream.com,help.curiositystream.com,https://help.curiositystream.com/hc/en-us/articles/360041434931-How-do-I-cancel-my-subscription
+Frndly TV,video,frndlytv.com,help.frndlytv.com,https://help.frndlytv.com/hc/en-us/articles/360041838351-How-do-I-cancel-my-subscription
+MUBI,video,mubi.com,help.mubi.com,https://help.mubi.com/en/articles/how-do-i-cancel-my-subscription
+Criterion Channel,video,criterionchannel.com,help.criterionchannel.com,https://help.criterionchannel.com/hc/en-us/articles/360029419973-How-do-I-cancel-my-subscription
+Spotify,audio,spotify.com,support.spotify.com,https://support.spotify.com/us/article/cancel-premium/
+Apple Music,audio,apple.com,support.apple.com,https://support.apple.com/en-us/118223
+Amazon Music Unlimited,audio,amazon.com,www.amazon.com,https://www.amazon.com/gp/help/customer/display.html?nodeId=GDAJVTYB8XY2DCZQ
+YouTube Music,audio,youtube.com,support.google.com,https://support.google.com/youtubemusic/answer/6308278
+Pandora,audio,pandora.com,help.pandora.com,https://help.pandora.com/s/article/Cancel-subscription
+SiriusXM,audio,siriusxm.com,care.siriusxm.com,https://www.siriusxm.com/support/cancel
+Tidal,audio,tidal.com,support.tidal.com,https://support.tidal.com/hc/en-us/articles/202453191-How-do-I-cancel-my-subscription
+Audible,audio,audible.com,www.audible.com,https://www.audible.com/help/article/cancel-membership
+Calm,wellness,calm.com,support.calm.com,https://support.calm.com/hc/en-us/articles/115002473607-How-do-I-cancel-my-subscription
+Headspace,wellness,headspace.com,help.headspace.com,https://help.headspace.com/hc/en-us/articles/115008197207-How-do-I-cancel-my-subscription
+New York Times,news,nytimes.com,help.nytimes.com,https://help.nytimes.com/hc/en-us/articles/360003499613-Cancel-your-subscription
+Wall Street Journal,news,wsj.com,customercenter.wsj.com,https://customercenter.wsj.com/en-us/article/How-do-I-cancel-my-subscription
+Washington Post,news,washingtonpost.com,helpcenter.washingtonpost.com,https://helpcenter.washingtonpost.com/hc/en-us/articles/115003675928-Stop-or-cancel-a-subscription
+Los Angeles Times,news,latimes.com,www.latimes.com,https://www.latimes.com/about/la-times-cancel-subscription
+Boston Globe,news,bostonglobe.com,help.bostonglobe.com,https://help.bostonglobe.com/hc/en-us/articles/cancel-subscription
+The Atlantic,news,theatlantic.com,support.theatlantic.com,https://support.theatlantic.com/hc/en-us/articles/360011374734-How-do-I-cancel-my-subscription
+The New Yorker,news,newyorker.com,www.newyorker.com,https://www.newyorker.com/customer-care
+Bloomberg,news,bloomberg.com,www.bloomberg.com,https://www.bloomberg.com/subscription-faq
+The Economist,news,economist.com,myaccount.economist.com,https://myaccount.economist.com/s/article/How-do-I-cancel-my-subscription
+USA Today,news,usatoday.com,help.usatoday.com,https://help.usatoday.com/s/article/How-do-I-cancel-my-subscription
+Chicago Tribune,news,chicagotribune.com,www.chicagotribune.com,https://www.chicagotribune.com/about/cancel-subscription/
+Financial Times,news,ft.com,help.ft.com,https://help.ft.com/faq/manage-my-subscription/how-do-i-cancel-my-subscription/
+Barron's,news,barrons.com,customercenter.barrons.com,https://customercenter.barrons.com/en-us/article/How-do-I-cancel-my-subscription
+Business Insider,news,businessinsider.com,help.businessinsider.com,https://help.businessinsider.com/hc/en-us/articles/How-do-I-cancel-my-subscription
+Wired,news,wired.com,www.wired.com,https://www.wired.com/customer-care
+Medium,news,medium.com,help.medium.com,https://help.medium.com/hc/en-us/articles/115015792748-Cancel-your-Medium-membership
+Consumer Reports,news,consumerreports.org,www.consumerreports.org,https://www.consumerreports.org/cro/customerservice/index.htm
+Microsoft 365,software,microsoft.com,support.microsoft.com,https://support.microsoft.com/en-us/account-billing/how-to-cancel-a-microsoft-subscription-a6f3a6c5-bf6f-4f4c-9b28-22e9da1d3e1a
+Adobe Creative Cloud,software,adobe.com,helpx.adobe.com,https://helpx.adobe.com/manage-account/using/cancel-subscription.html
+Dropbox,software,dropbox.com,help.dropbox.com,https://help.dropbox.com/plans/downgrade-dropbox-plans
+Google One,software,google.com,support.google.com,https://support.google.com/googleone/answer/9140429
+iCloud+,software,apple.com,support.apple.com,https://support.apple.com/en-us/108047
+Norton 360,software,norton.com,support.norton.com,https://support.norton.com/sp/en/us/home/current/solutions/v63108520
+McAfee,software,mcafee.com,www.mcafee.com,https://www.mcafee.com/support/s/article/000001940
+Grammarly,software,grammarly.com,support.grammarly.com,https://support.grammarly.com/hc/en-us/articles/115000090892-How-do-I-cancel-my-subscription
+Canva,software,canva.com,www.canva.com,https://www.canva.com/help/cancel-subscription/
+Zoom,software,zoom.us,support.zoom.com,https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0063066
+Duolingo,software,duolingo.com,support.duolingo.com,https://support.duolingo.com/hc/en-us/articles/204830690-How-do-I-cancel-my-Super-subscription
+LinkedIn Premium,software,linkedin.com,www.linkedin.com,https://www.linkedin.com/help/linkedin/answer/a523122
+ChatGPT Plus,software,openai.com,help.openai.com,https://help.openai.com/en/articles/7232927-how-do-i-cancel-my-chatgpt-plus-subscription
+Claude Pro,software,claude.ai,support.claude.com,https://support.claude.com/en/articles/8325612-how-do-i-cancel-my-claude-pro-or-claude-max-plan
+Perplexity Pro,software,perplexity.ai,www.perplexity.ai,https://www.perplexity.ai/help-center/en/articles/10354930-how-do-i-cancel-my-subscription
+Evernote,software,evernote.com,help.evernote.com,https://help.evernote.com/hc/en-us/articles/208314238-How-to-cancel-an-Evernote-subscription
+1Password,software,1password.com,support.1password.com,https://support.1password.com/cancel-account/
+LastPass,software,lastpass.com,support.lastpass.com,https://support.lastpass.com/s/document-item?bundleId=lastpass&topicId=LastPass/cancel-premium-families.html
+NordVPN,software,nordvpn.com,support.nordvpn.com,https://support.nordvpn.com/hc/en-us/articles/19504524398353-How-to-cancel-NordVPN-subscription
+ExpressVPN,software,expressvpn.com,www.expressvpn.com,https://www.expressvpn.com/support/manage-account/cancel-subscription/
+QuickBooks Online,software,intuit.com,quickbooks.intuit.com,https://quickbooks.intuit.com/learn-support/en-us/help-article/cancel-subscription/cancel-quickbooks-online-subscription/L2YxfrLzm_US_en_US
+Experian CreditWorks,software,experian.com,www.experian.com,https://www.experian.com/help/cancel-membership.html
+LifeLock,software,lifelock.com,www.lifelock.com,https://www.lifelock.com/cancel
+Ancestry,software,ancestry.com,support.ancestry.com,https://support.ancestry.com/s/article/Canceling-a-Subscription
+Tinder,dating,tinder.com,www.help.tinder.com,https://www.help.tinder.com/hc/en-us/articles/115003503646-How-do-I-cancel-my-subscription
+Hinge,dating,hinge.co,help.hinge.co,https://help.hinge.co/hc/en-us/articles/360007206454-How-do-I-cancel-my-subscription
+Bumble,dating,bumble.com,support.bumble.com,https://support.bumble.com/hc/en-us/articles/27034047786525-How-do-I-cancel-my-subscription
+Match,dating,match.com,www.match.com,https://www.match.com/help/helpcenter.aspx
+eHarmony,dating,eharmony.com,www.eharmony.com,https://www.eharmony.com/help/cancel-subscription/
+Xbox Game Pass,gaming,xbox.com,support.xbox.com,https://support.xbox.com/en-US/help/subscriptions-billing/manage-subscriptions/cancel-recurring-billing-or-subscription
+PlayStation Plus,gaming,playstation.com,www.playstation.com,https://www.playstation.com/en-us/support/subscriptions/cancel-playstation-subscription/
+Nintendo Switch Online,gaming,nintendo.com,en-americas-support.nintendo.com,https://en-americas-support.nintendo.com/app/answers/detail/a_id/41170
+EA Play,gaming,ea.com,help.ea.com,https://help.ea.com/en/help/faq/cancel-ea-play/
+Ubisoft+,gaming,ubisoft.com,www.ubisoft.com,https://www.ubisoft.com/en-us/help/ubisoft-plus/article/cancelling-your-ubisoft-subscription/000065062
+Planet Fitness,fitness,planetfitness.com,www.planetfitness.com,https://www.planetfitness.com/about-planet-fitness/customer-service
+LA Fitness,fitness,lafitness.com,www.lafitness.com,https://www.lafitness.com/Pages/faq.aspx
+24 Hour Fitness,fitness,24hourfitness.com,www.24hourfitness.com,https://www.24hourfitness.com/membership/cancel-membership
+Anytime Fitness,fitness,anytimefitness.com,www.anytimefitness.com,https://www.anytimefitness.com/faq/
+Crunch Fitness,fitness,crunch.com,www.crunch.com,https://www.crunch.com/faq
+Equinox,fitness,equinox.com,www.equinox.com,https://www.equinox.com/faq
+Gold's Gym,fitness,goldsgym.com,www.goldsgym.com,https://www.goldsgym.com/faq/
+Life Time,fitness,lifetime.life,www.lifetime.life,https://www.lifetime.life/membership/cancel-membership.html
+Orangetheory,fitness,orangetheory.com,www.orangetheory.com,https://www.orangetheory.com/en-us/faq
+Peloton,fitness,onepeloton.com,support.onepeloton.com,https://support.onepeloton.com/s/article/360049187051-Cancel-Your-Peloton-Membership
+Strava,fitness,strava.com,support.strava.com,https://support.strava.com/hc/en-us/articles/216917127-Cancel-your-Subscription
+Noom,fitness,noom.com,www.noom.com,https://www.noom.com/support/faqs/account-and-billing/2017/04/how-do-i-cancel-my-subscription/
+WeightWatchers,fitness,weightwatchers.com,www.weightwatchers.com,https://www.weightwatchers.com/us/cancel
+ClassPass,fitness,classpass.com,help.classpass.com,https://help.classpass.com/hc/en-us/articles/203953325-How-do-I-cancel-my-membership
+BODi,fitness,bodi.com,www.bodi.com,https://www.bodi.com/support
+Fitbit Premium,fitness,fitbit.com,support.google.com,https://support.google.com/fitbit/answer/14236419
+DoorDash DashPass,food,doordash.com,help.doordash.com,https://help.doordash.com/consumers/s/article/How-do-I-cancel-my-DashPass-subscription
+Uber One,food,uber.com,help.uber.com,https://help.uber.com/riders/article/cancel-uber-one-membership
+Instacart+,food,instacart.com,www.instacart.com,https://www.instacart.com/help/section/360007902791/360039162792
+Grubhub+,food,grubhub.com,www.grubhub.com,https://www.grubhub.com/help/article/how-do-i-cancel-grubhub-plus
+Lyft Pink,food,lyft.com,help.lyft.com,https://help.lyft.com/hc/en-us/all/articles/1500003195822
+HelloFresh,food,hellofresh.com,www.hellofresh.com,https://www.hellofresh.com/about/faq/how-do-i-cancel-my-subscription
+Home Chef,food,homechef.com,support.homechef.com,https://support.homechef.com/hc/en-us/articles/115003520534-How-do-I-cancel-my-subscription
+Factor,food,factor75.com,support.factor75.com,https://support.factor75.com/hc/en-us/articles/360041574291-How-do-I-cancel-my-subscription
+Green Chef,food,greenchef.com,www.greenchef.com,https://www.greenchef.com/faq
+EveryPlate,food,everyplate.com,www.everyplate.com,https://www.everyplate.com/faq
+Blue Apron,food,blueapron.com,support.blueapron.com,https://support.blueapron.com/hc/en-us/articles/115015848548-How-do-I-cancel-my-subscription
+Hungryroot,food,hungryroot.com,help.hungryroot.com,https://help.hungryroot.com/hc/en-us/articles/360036466293-How-do-I-cancel-my-subscription
+Misfits Market,food,misfitsmarket.com,help.misfitsmarket.com,https://help.misfitsmarket.com/hc/en-us/articles/How-do-I-cancel-my-subscription
+Thrive Market,food,thrivemarket.com,help.thrivemarket.com,https://help.thrivemarket.com/hc/en-us/articles/115003469072-How-do-I-cancel-my-membership
+ButcherBox,food,butcherbox.com,support.butcherbox.com,https://support.butcherbox.com/hc/en-us/articles/360001342473-How-do-I-cancel-my-subscription
+Daily Harvest,food,daily-harvest.com,help.daily-harvest.com,https://help.daily-harvest.com/hc/en-us/articles/360000590051-How-do-I-cancel-my-subscription
+Amazon Prime,retail,amazon.com,www.amazon.com,https://www.amazon.com/gp/help/customer/display.html?nodeId=G34EUPKVMYFW8N2U
+Walmart+,retail,walmart.com,www.walmart.com,https://www.walmart.com/help/article/how-do-i-cancel-my-walmart-membership/
+Target Circle 360,retail,target.com,help.target.com,https://help.target.com/help/subcategoryarticle?childcat=Target+Circle+360&parentcat=Target+Circle
+Costco,retail,costco.com,customerservice.costco.com,https://customerservice.costco.com/app/answers/detail/a_id/1265
+Sam's Club,retail,samsclub.com,help.samsclub.com,https://help.samsclub.com/app/answers/detail/a_id/1088
+BJ's Wholesale,retail,bjs.com,www.bjs.com,https://www.bjs.com/customerservice
+Best Buy membership,retail,bestbuy.com,www.bestbuy.com,https://www.bestbuy.com/site/help-topics/my-best-buy-memberships/pcmcat1630611470436.c
+Chewy Autoship,retail,chewy.com,www.chewy.com,https://www.chewy.com/app/content/autoship
+Kindle Unlimited,retail,amazon.com,www.amazon.com,https://www.amazon.com/gp/help/customer/display.html?nodeId=G6ZPB4EYZCJ4M9CG
+Dollar Shave Club,retail,dollarshaveclub.com,help.dollarshaveclub.com,https://help.dollarshaveclub.com/hc/en-us/articles/115005575007-How-do-I-cancel-my-membership
+Harry's,retail,harrys.com,www.harrys.com,https://www.harrys.com/en/us/faq
+FabFitFun,retail,fabfitfun.com,support.fabfitfun.com,https://support.fabfitfun.com/hc/en-us/articles/360000476692-How-do-I-cancel-my-membership
+Ipsy,retail,ipsy.com,www.ipsy.com,https://www.ipsy.com/help
+Stitch Fix,retail,stitchfix.com,support.stitchfix.com,https://support.stitchfix.com/hc/en-us/articles/203948634-How-do-I-cancel-automatic-shipments
+Rent the Runway,retail,renttherunway.com,www.renttherunway.com,https://www.renttherunway.com/faq
+BarkBox,retail,barkbox.com,www.barkbox.com,https://www.barkbox.com/faq
+Hims,retail,hims.com,www.hims.com,https://www.hims.com/help-center
+Ro,retail,ro.co,help.ro.co,https://help.ro.co/hc/en-us/articles/360041218631-How-do-I-cancel-my-subscription
+Grove Collaborative,retail,grove.co,help.grove.co,https://help.grove.co/hc/en-us/articles/How-do-I-cancel-my-subscription
+Scentbird,retail,scentbird.com,www.scentbird.com,https://www.scentbird.com/faq
+Rocket Money,software,rocketmoney.com,help.rocketmoney.com,https://help.rocketmoney.com/en/articles/how-do-i-cancel-my-premium-subscription
+Scribd Everand,education,scribd.com,support.scribd.com,https://support.scribd.com/hc/en-us/articles/210134386-How-do-I-cancel-my-subscription
+Chegg,education,chegg.com,www.chegg.com,https://www.chegg.com/contactus
+Coursera Plus,education,coursera.org,www.coursera.support,https://www.coursera.support/s/article/208280036-Cancel-a-subscription
+MasterClass,education,masterclass.com,support.masterclass.com,https://support.masterclass.com/hc/en-us/articles/How-do-I-cancel-my-membership
+Babbel,education,babbel.com,support.babbel.com,https://support.babbel.com/hc/en-us/articles/205600258-How-can-I-cancel-my-subscription
+Rosetta Stone,education,rosettastone.com,support.rosettastone.com,https://support.rosettastone.com/s/article/How-do-I-cancel-my-subscription
+ABCmouse,education,abcmouse.com,www.abcmouse.com,https://www.abcmouse.com/support/cancel
+Skillshare,education,skillshare.com,help.skillshare.com,https://help.skillshare.com/hc/en-us/articles/205213228-How-do-I-cancel-my-membership
+Care.com,services,care.com,help.care.com,https://help.care.com/families/s/article/How-do-I-cancel-my-Premium-subscription
+Angi,services,angi.com,www.angi.com,https://www.angi.com/help
+LegalZoom,services,legalzoom.com,www.legalzoom.com,https://www.legalzoom.com/help/cancel-subscription
+Xfinity,telecom,xfinity.com,www.xfinity.com,https://www.xfinity.com/support/articles/cancel-xfinity-services
+Spectrum,telecom,spectrum.com,www.spectrum.net,https://www.spectrum.net/support/manage-account/cancel-spectrum-service
+AT&T Internet,telecom,att.com,www.att.com,https://www.att.com/support/article/my-account/KM1008728/
+Verizon Fios,telecom,verizon.com,www.verizon.com,https://www.verizon.com/support/cancel-service-faqs/
+Cox,telecom,cox.com,www.cox.com,https://www.cox.com/residential/support/cancel-cox-services.html
+DISH,telecom,dish.com,www.dish.com,https://www.dish.com/support/account/cancel-service/
+ADT,home,adt.com,help.adt.com,https://help.adt.com/s/article/How-do-I-cancel-my-ADT-service
+SimpliSafe,home,simplisafe.com,support.simplisafe.com,https://support.simplisafe.com/articles/account-billing/how-do-i-cancel-my-monitoring-service
+Ring Protect,home,ring.com,ring.com,https://ring.com/support/articles/ring-protect-cancel
+Vivint,home,vivint.com,www.vivint.com,https://www.vivint.com/support/billing/cancel-service
