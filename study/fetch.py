@@ -113,6 +113,16 @@ def account_links(body: str, base: str, dom: str, help_host: str) -> list[str]:
     return res[:5]
 
 
+CANCEL_WORD = re.compile(r"cancel|terminat|end (?:your|my) (?:membership|subscription)|turn off auto-?renew", re.I)
+
+
+def thin_article(text: str) -> bool:
+    """True when the page has no real cancellation article body (a script-only help centre, a
+    collapsed FAQ, a shell): fewer than two lines of eight or more words that mention cancelling."""
+    lines = [ln for ln in text.split("\n") if CANCEL_WORD.search(ln) and len(ln.split()) >= 8]
+    return len(text) < 400 or len(lines) < 2
+
+
 RENDER = False
 _browser = None
 _render_sem = asyncio.Semaphore(3)
@@ -204,7 +214,7 @@ async def one(row: dict, help_url: str, client, wb: Wayback, out: Path, sem) -> 
                     body = decode(snap["body"])
                     hp["source"] = f"wayback:{snap['ts']}"
                     text = page_text(body)
-            if len(text) < 400 and RENDER:
+            if RENDER and thin_article(text):
                 rbody, rstatus = await render(help_url)
                 if rbody and len(page_text(rbody)) > len(text) and not walled({"status": rstatus, "body": rbody.encode()}):
                     body = rbody

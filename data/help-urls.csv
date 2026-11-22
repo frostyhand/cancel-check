@@ -4,7 +4,7 @@ Hulu,https://help.hulu.com/article/hulu-how-to-cancel,"seed, unconfirmed"
 Disney+,https://help.disneyplus.com/article/disneyplus-cancel,hand: US article id inferred from regional variants (disneyplus-en-es-cancel); confirm on read
 HBO Max,https://help.hbomax.com/us/Answer/Detail/000001191,finder seed score 15
 Peacock,https://www.peacocktv.com/help/article/cancellation,hand: site search
-Paramount+,https://help.paramountplus.com/s/article/PD-How-do-I-cancel-my-subscription,"seed, unconfirmed"
+Paramount+,https://help.paramountplus.com/s/article/PD-How-can-I-cancel-my-Paramount-subscription,hand: slug built from the article title listed on the Account & Billing topic page; confirm on read
 Apple TV,https://support.apple.com/en-us/118428,finder seed score 15
 YouTube TV,https://support.google.com/youtubetv/answer/7129668?hl=en&co=GENIE.Platform%3DDesktop,hand: site search
 YouTube Premium,https://support.google.com/youtube/answer/6308278,finder seed score 15
@@ -17,7 +17,7 @@ AMC+,"https://support.amcplus.com/kb/guide/en/how-do-i-cancel-amc-iIPM4dreK2/Ste
 BritBox,https://help.britbox.com/hc/en-us/articles/360042770554-How-do-I-cancel-my-BritBox-subscription-via-Amazon-Apple-TV-Roku-Google-Play,finder cdx score 18
 Crunchyroll,https://help.crunchyroll.com/hc/en-us/articles/17931128982164-How-do-I-cancel-my-membership,finder cdx score 18
 ESPN,https://support.espn.com/hc/en-us/articles/40377550796308-Cancelling-Your-ESPN-Select-or-Unlimited-Subscription,finder cdx score 18
-DirecTV Stream,https://www.directv.com/guide/EPISODE/Karamo-Unlock-Oops-I-Forgot-to-Cancel-Her-Plane-Ticket-Truth-Found-My-Sister-While-Scrolling-4734e3a2-1846-2d86-a2f9-d57ddea2b21e,finder cdx score 12
+DirecTV Stream,https://www.directv.com/customer/cancel-help,hand: site search
 Discovery+,https://help.discoveryplus.com/hc/en-us/articles/360053336814-How-do-I-cancel-discovery,finder cdx score 16
 Shudder,"https://support.shudder.com/kb/guide/en/how-do-i-cancel-lM9ZKZYnA8/Steps/3638219,3747434",finder cdx score 16
 CuriosityStream,https://help.curiositystream.com/hc/en-us/articles/204913197-How-do-I-cancel-my-subscription,finder cdx score 18
@@ -33,7 +33,7 @@ SiriusXM,https://www.siriusxm.com/help/manage-or-cancel-service,hand: site searc
 Tidal,https://support.tidal.com/hc/en-us/articles/201314601-Cancel-TIDAL-Subscription-or-Trial,finder cdx score 16
 Audible,https://www.audible.com/help/article/cancel-membership,finder seed score 11
 Calm,https://support.calm.com/hc/en-us/articles/115002473607-How-to-Cancel-Your-Subscription-or-Free-Trial,finder cdx score 16
-Headspace,https://help.headspace.com/hc/en-us/articles/360010693694-How-do-I-cancel-my-Family-Plan,finder cdx score 18
+Headspace,https://help.headspace.com/hc/en-us/articles/115008364988-How-do-I-cancel-my-subscription,hand: site search
 New York Times,https://help.nytimes.com/hc/en-us/articles/360003499613-Cancel-your-subscription,finder seed score 18
 Wall Street Journal,https://customercenter.wsj.com/en-us/article/How-do-I-cancel-my-subscription,"seed, unconfirmed"
 Washington Post,https://helpcenter.washingtonpost.com/hc/en-us/articles/360000177571-How-to-cancel-your-digital-only-subscription,finder cdx score 18
@@ -41,7 +41,7 @@ Los Angeles Times,https://www.latimes.com/about/la-times-cancel-subscription,"se
 Boston Globe,https://customerservice.bostonglobe.com/hc/en-us/articles/360020449212-How-do-I-cancel-my-Boston-Globe-subscription,hand: site search
 The Atlantic,https://support.theatlantic.com/hc/en-us/articles/360049276854-Cancel-your-subscription,finder cdx score 18
 The New Yorker,https://www.newyorker.com/customer-care,"seed, unconfirmed"
-Bloomberg,https://www.bloomberg.com/subscription-faq,"seed, unconfirmed"
+Bloomberg,https://www.bloomberg.com/help/question/cancel-digital-access-subscription/,hand: site search
 The Economist,https://myaccount.economist.com/s/sfsites/aura?message=%7B%22actions%22%3A%5B%7B%22descriptor%22%3A%22serviceComponent%3A%2F%2Fui.self.service.components.controller.SimilarArticlesDataProviderController%2FACTION%24getSimilarArticles%22%2C%22callingDescriptor%22%3A%22markup%3A%2F%2FselfService%3AsimilarArticlesDataProvider%22%2C%22params%22%3A%7B%22articleUrlName%22%3A%22How-do-I-cancel-my-subscription%22%2C%22limit%22%3A5%2C%22language%22%3A%22en_US%22%7D%2C%22version%22%3A%2265.0%22%2C%22storable%22%3Atrue%7D%5D%7D&aura.context=%7B%22mode%22%3A%22PROD%22%2C%22fwuid%22%3A%22N2Y0ZzlQbmRwS2MzaS1IQmVWeVhGQTFLcUUxeUY3ZVB6dE9hR0VheDVpb2cxMy4zMzU1NDQzMi41MDMzMTY0OA%22%2C%22app%22%3A%22siteforce%3AcommunityApp%22%2C%22loaded%22%3A%7B%22APPLICATION%40markup%3A%2F%2Fsiteforce%3AcommunityApp%22%3A%221421_1ONUbqrcWjO-fn-_99qwuw%22%7D%2C%22apck%22%3A%22JHt0aW1lc3RhbXB9MDAwMDAwMDA1MjBlbl9VUw%22%2C%22uad%22%3Atrue%7D&aura.isAction=true,finder cdx score 2
 USA Today,https://help.usatoday.com/?marketCode=USATCW&success-url=https%3A%2F%2Fpuzzles.usatoday.com%2F%3Futm_source%3Dtechnavia&theme=crosswords&itm_campaign=duplicate&itm_content=help&itm_medium=onsite&itm_source=onsite&cancel-url=https%3A%2F%2Fpuzzles.usatoday.com%2F%3Futm_source%3Dtechnavia,finder cdx score 5
 Chicago Tribune,https://www.chicagotribune.com/2001/12/16/rare-triple-transplant-for-teen-canceled/,finder cdx score 14
@@ -53,13 +53,13 @@ Medium,https://help.medium.com/hc/en-us/articles/360033418214-Trouble-canceling-
 Consumer Reports,https://www.consumerreports.org/member-support/,hand: site search (member support page)
 Microsoft 365,https://support.microsoft.com/en-us/accounts-billing/subscriptions/cancel-a-microsoft-365-subscription,hand: site search
 Adobe Creative Cloud,https://helpx.adobe.com/manage-account/using/cancel-subscription.html,finder seed score 16
-Dropbox,https://help.dropbox.com/plans/cancel-family-plan,finder cdx score 18
+Dropbox,https://help.dropbox.com/plans/downgrade-dropbox-individual-plans,hand: site search
 Google One,https://support.google.com/googleone/answer/9056360?hl=en&co=GENIE.Platform%3DDesktop,hand: site search
-iCloud+,https://support.apple.com/en-us/108047,finder seed score 3
+iCloud+,https://support.apple.com/en-us/108318,hand: site search
 Norton 360,https://support.norton.com/sp/en/us/home/current/solutions/kb20090818144126EN,hand: site search
 McAfee,https://www.mcafee.com/support/articles/en_US/Knowledge/000001781,hand: site search
 Grammarly,https://support.grammarly.com/hc/en-us/articles/115000090172-How-do-I-cancel-my-subscription,finder cdx score 18
-Canva,https://www.canva.com/help/cancel-subscription/,"seed, unconfirmed"
+Canva,https://www.canva.com/help/cancel-canva-plan/,hand: site search
 Zoom,https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0066687,hand: site search
 Duolingo,https://www.duolingo.com/help/cancel-my-super-duolingo-subscription,hand: site search
 LinkedIn Premium,https://www.linkedin.com/help/linkedin/answer/a545578,hand: site search
@@ -67,46 +67,46 @@ ChatGPT Plus,https://help.openai.com/en/articles/7232927-how-do-i-cancel-my-chat
 Claude Pro,https://support.claude.com/en/articles/8325617-how-do-i-cancel-my-paid-claude-subscription,finder cdx score 18
 Perplexity Pro,https://www.perplexity.ai/help-center/en/articles/10354283-canceling-a-subscription,finder cdx score 18
 Evernote,https://help.evernote.com/hc/en-us/articles/115005949208-How-to-Cancel-Your-Evernote-Subscription,finder cdx score 18
-1Password,https://support.1password.com/_search?q=cancel,finder cdx score 2
-LastPass,https://support.lastpass.com/s/document-item?bundleId=lastpass&topicId=LastPass/cancel-premium-families.html,"seed, unconfirmed"
+1Password,https://support.1password.com/manage-subscription/,hand: site search
+LastPass,https://support.lastpass.com/s/document-item?language=en_US&_LANG=enus&bundleId=lastpass&topicId=LastPass%2Fcancel-premium-plan.html,hand: site search
 NordVPN,https://support.nordvpn.com/hc/en-us/articles/19556844985489-How-to-cancel-auto-renewal-for-your-NordVPN-subscription,hand: Zendesk search API
-ExpressVPN,https://www.expressvpn.com/support/manage-account/cancel-subscription/,"seed, unconfirmed"
-QuickBooks Online,https://quickbooks.intuit.com/community/account-management-35/how-to-cancel-subscription-100686,finder cdx score 18
-Experian CreditWorks,https://www.experian.com/help/cancel-membership.html,"seed, unconfirmed"
-LifeLock,https://www.lifelock.com/cancel,"seed, unconfirmed"
+ExpressVPN,https://www.expressvpn.com/support/manage-account/cancel-expressvpn-subscription/,hand: site search
+QuickBooks Online,https://quickbooks.intuit.com/learn-support/en-us/help-article/cancel-products-services/cancel-quickbooks-online-subscription-trial/L0MFTXlbw_US_en_US,hand: site search
+Experian CreditWorks,https://www.experian.com/help/how-to-cancel-experian-membership.html,hand: site search
+LifeLock,https://lifelock.norton.com/legal/refundpolicy,hand: site search (cancellation and refund policy)
 Ancestry,https://support.ancestry.com/s/article/Canceling-a-Subscription?language=en_US,hand: site search
-Tinder,https://www.help.tinder.com/hc/fil/articles/115003554466-Pag-cancel-ng-iyong-subscription-o-membership,finder cdx score 18
+Tinder,https://www.help.tinder.com/hc/en-us/articles/115003554466,hand: finder pick moved from fil locale to en-us
 Hinge,https://help.hinge.co/hc/en-us/articles/36311108859411-Adjusting-or-Canceling-Your-Subscription,hand: Zendesk search API
 Bumble,https://support.bumble.com/hc/en-us/articles/28534541366045-Canceling-subscriptions,finder cdx score 18
 Match,https://help.match.com/hc/en-us/articles/6077124196891-Canceling-a-Match-Subscription,hand: site search
-eHarmony,https://www.eharmony.com/dating-advice/getting-to-know/how-to-cancel-a-date/,finder cdx score 16
+eHarmony,https://support.eharmony.com/app/answers/detail/a_id/222/~/how-do-i-cancel-my-subscription,hand: site search
 Xbox Game Pass,https://support.xbox.com/en-US/help/subscriptions-billing/manage-subscriptions/cancel-recurring-billing-or-subscription,"seed, unconfirmed"
 PlayStation Plus,https://www.playstation.com/en-us/support/subscriptions/cancel-playstation-plus/,hand: site search
 Nintendo Switch Online,https://en-americas-support.nintendo.com/app/answers/detail/a_id/54285/~/how-to-cancel-auto-renewal-for-an-in-game-subscription,finder cdx score 18
-EA Play,https://help.ea.com/en/articles/ea-account/how-to-cancel-pogo/,finder cdx score 18
+EA Play,https://help.ea.com/en/articles/ea-account/how-to-cancel-ea-play/,hand: site search
 Ubisoft+,https://www.ubisoft.com/en-us/help/ubisoft-plus/article/cancelling-your-ubisoft-subscription/000065062,"seed, unconfirmed"
 Planet Fitness,https://www.planetfitness.com/about-planet-fitness/customer-service,finder seed score 10
 LA Fitness,https://www.lafitness.com/Pages/CancelStd.aspx,finder cdx score 13
 24 Hour Fitness,https://www.24hourfitness.com/members/cancel/,finder cdx score 12
-Anytime Fitness,https://www.anytimefitness.com/en-ie/submit-cancellation-request,finder cdx score 10
+Anytime Fitness,https://www.anytimefitness.com/submit-cancellation-request/,hand: finder pick moved from en-ie to US path; confirm on read
 Crunch Fitness,https://www.crunch.com/faq,finder seed score 8
 Equinox,https://www.equinox.com/faq,finder seed score 10
 Gold's Gym,https://www.goldsgym.com/cancellation-request/,finder cdx score 16
 Life Time,https://my.lifetime.life/faq/membership/membership-changes/how-do-i-cancel-my-membership.html,hand: site search
-Orangetheory,https://www.orangetheory.com/da-dk/cancellation-information,finder cdx score 11
+Orangetheory,https://www.orangetheory.com/en-us/cancellation-information,hand: finder pick moved from da-dk locale to en-us
 Peloton,https://support.onepeloton.com/s/article/Peloton-Membership-How-to-Manage-Your-All-Access-Membership?language=en_US,hand: site search
 Strava,https://support.strava.com/en-us/articles/15401936-how-do-i-cancel-my-subscription,finder cdx score 18
 Noom,https://www.noom.com/support/faqs/subscription-and-billing/2025/10/how-to-cancel-your-noom-subscription-or-trial/,hand: site search
-WeightWatchers,https://www.weightwatchers.com/nz/cancellation,finder cdx score 13
+WeightWatchers,https://www.weightwatchers.com/us/cancellation,hand: finder pick moved from nz to us
 ClassPass,https://help.classpass.com/hc/en-us/articles/204578119-How-do-I-cancel-my-ClassPass-membership,finder cdx score 18
 BODi,https://www.bodi.com/support,"seed, unconfirmed"
 Fitbit Premium,https://support.google.com/fitbit/answer/14236419,"seed, unconfirmed"
-DoorDash DashPass,https://help.doordash.com/en-nz/consumers/article/how-do-i-cancel-my-dashpass-subscription,finder cdx score 18
-Uber One,https://help.uber.com/am/riders/article/how-do-i-cancel-my-uber-one-membership?nodeId=ab7bdae8-8f9b-48d6-9c7c-990feccdc4e8,finder cdx score 17
-Instacart+,https://www.instacart.com/help/section/360007902791/360039162792,"seed, unconfirmed"
+DoorDash DashPass,https://help.doordash.com/en-us/consumers/article/how-do-i-cancel-my-dashpass-subscription,hand: finder pick moved from en-nz to en-us
+Uber One,https://help.uber.com/riders/article/how-do-i-cancel-my-uber-one-membership?nodeId=ab7bdae8-8f9b-48d6-9c7c-990feccdc4e8,hand: finder pick moved from am locale to default
+Instacart+,https://www.instacart.com/help/section/107169420/423178048,hand: site search
 Grubhub+,https://www.grubhub.com/help/article/how-do-i-cancel-grubhub-plus,"seed, unconfirmed"
-Lyft Pink,https://help.lyft.com/hc/en-us/all/articles/115012922687-Cancel-and-no-show-policy-for-riders,finder cdx score 16
-HelloFresh,https://www.hellofresh.com/?redirectUrl=%2Fcancellation%2F2695905,finder cdx score 7
+Lyft Pink,https://help.lyft.com/hc/en-us/all/articles/360037342653-Lyft-Pink,hand: site search
+HelloFresh,https://support.hellofresh.com/hc/en-us/articles/115008544627-How-do-I-cancel-,hand: site search
 Home Chef,https://support.homechef.com/hc/en-us/articles/210097853-How-do-I-cancel-my-subscription,finder cdx score 18
 Factor,https://support.factor75.com/hc/en-us/articles/360041574291-How-do-I-cancel-my-subscription,"seed, unconfirmed"
 Green Chef,https://www.greenchef.com/about/how-to-cancel-greenchef-subscription,finder cdx score 18
@@ -119,43 +119,43 @@ ButcherBox,https://support.butcherbox.com/hc/en-us/articles/115012116548-How-do-
 Daily Harvest,https://help.daily-harvest.com/hc/en-us/articles/360000590051-How-do-I-cancel-my-subscription,"seed, unconfirmed"
 Amazon Prime,https://www.amazon.com/gp/help/customer/display.html?nodeId=G34EUPKVMYFW8N2U,finder seed score 10
 Walmart+,https://www.walmart.com/help/article/manage-walmart-membership/126c9a990a944c3abd8531de52a87440,hand: site search
-Target Circle 360,https://help.target.com/help/subcategoryarticle?childcat=Edit+or+cancel+order&parentcat=Orders+%26+Purchases,finder cdx score 16
+Target Circle 360,https://www.target.com/help/article/000211093,hand: site search
 Costco,https://customerservice.costco.com/app/answers/detail/a_id/1308/~/how-can-i-cancel-my-costco-membership,finder cdx score 16
 Sam's Club,https://help.samsclub.com/app/answers/detail/a_id/2563/~/how-to-cancel-sams-club-membership,hand: site search
-BJ's Wholesale,https://www.bjs.com/product/jbl-tune-flex-2-true-wireless-noise-cancelling-earbuds/3000000000005694751/,finder cdx score 16
-Best Buy membership,https://www.bestbuy.com/product/apple-airpods-4-with-active-noise-cancellation-white/JJGCQ832YX,finder cdx score 16
+BJ's Wholesale,https://help.bjs.com/hc/en-us/articles/26709238747284-How-do-I-cancel-my-Membership,hand: site search
+Best Buy membership,https://www.bestbuy.com/site/best-buy-membership/best-buy-membership-faqs/pcmcat1630361388557.c?id=pcmcat1630361388557,hand: site search (membership FAQ)
 Chewy Autoship,https://www.chewy.com/customer-care/autoship/creating-or-updating-autoship/cancel-an-autoship,finder cdx score 11
 Kindle Unlimited,https://www.amazon.com/gp/help/customer/display.html?nodeId=G6ZPB4EYZCJ4M9CG,finder seed score 4
 Dollar Shave Club,https://help.dollarshaveclub.com/hc/en-us/articles/115005575007-How-do-I-cancel-my-membership,"seed, unconfirmed"
 Harry's,https://www.harrys.com/en/us/faq,"seed, unconfirmed"
 FabFitFun,https://support.fabfitfun.com/hc/en-us/articles/360000476692-How-do-I-cancel-my-membership,"seed, unconfirmed"
-Ipsy,https://www.ipsy.com/,finder seed score 3
+Ipsy,https://help.ipsy.com/hc/en-us/articles/4405740810007-How-do-I-Cancel-My-IPSY-Subscription,hand: site search
 Stitch Fix,https://support.stitchfix.com/support/solutions/articles/153000257219-how-to-cancel-your-account,finder cdx score 11
 Rent the Runway,https://www.renttherunway.com/help/faq?a=How-can-I-cancel-my-membership%3F---id--G8h0YyNgTKmFuL72BF7jHg,finder cdx score 1
 BarkBox,https://www.barkbox.com/faq,"seed, unconfirmed"
-Hims,https://www.hims.com/help-center,"seed, unconfirmed"
-Ro,https://help.ro.co/hc/en-us/articles/360041218631-How-do-I-cancel-my-subscription,"seed, unconfirmed"
+Hims,https://support.hims.com/hc/en-us/articles/360000962263-How-do-I-cancel-my-subscription,hand: site search
+Ro,https://ro.co/perspectives/patients-first-making-painless-cancel/,hand: site search (Ro's own page on cancelling; no help article found)
 Grove Collaborative,https://help.grove.co/hc/en-us/articles/How-do-I-cancel-my-subscription,"seed, unconfirmed"
 Scentbird,https://www.scentbird.com/faq,finder seed score 1
 Rocket Money,https://help.rocketmoney.com/en/articles/934402-how-do-i-cancel-a-subscription,finder cdx score 18
 Scribd Everand,https://support.scribd.com/hc/en-us/articles/210134046-How-to-cancel-your-Scribd-subscription,hand: Zendesk search API
-Chegg,https://www.chegg.com/en/contactus,finder seed score 9
-Coursera Plus,https://www.coursera.support/s/article/208280036-Cancel-a-subscription,"seed, unconfirmed"
-MasterClass,https://support.masterclass.com/hc/en-us/articles/How-do-I-cancel-my-membership,"seed, unconfirmed"
+Chegg,https://www.chegg.com/en/contactus?g=Subscriptions,hand: site search (help centre subscriptions topic)
+Coursera Plus,https://www.coursera.support/s/article/learner-000001189?language=en_US,hand: site search
+MasterClass,https://www.masterclass.com/help-center/masterclass/answers/cancelling-your-subscription-renewal--id--M2McWBvNTh-WNRR6llmkAw,hand: site search
 Babbel,https://support.babbel.com/hc/en-us/articles/205600298-Canceling-a-subscription,finder cdx score 18
-Rosetta Stone,https://support.rosettastone.com/s/article/Cancel-your-Subscription?language=de,finder cdx score 17
-ABCmouse,https://www.abcmouse.com/support/cancel,"seed, unconfirmed"
+Rosetta Stone,https://support.rosettastone.com/s/article/Cancel-your-Subscription?language=en_US,hand: finder pick moved from de to en_US
+ABCmouse,https://support.abcmouse.com/hc/en-us/articles/34385750917783-How-to-Cancel-Your-ABCmouse-Subscription-Direct-Billing,hand: site search
 Skillshare,https://help.skillshare.com/hc/en-us/articles/115001701651-How-do-I-cancel-my-Skillshare-membership,finder cdx score 18
-Care.com,https://help.care.com/families/s/article/How-do-I-cancel-my-Premium-subscription,"seed, unconfirmed"
-Angi,https://www.angi.com/articles/can-contractor-cancel-contract-i-signed.htm,finder cdx score 11
-LegalZoom,https://www.legalzoom.com/articles/how-businesses-are-dealing-with-canceled-events,finder cdx score 14
+Care.com,https://help.care.com/families/s/article/How-do-I-cancel-my-premium-membership?language=en_US,hand: site search
+Angi,https://www.angi.com/faq/canceling-my-membership,hand: site search
+LegalZoom,https://www.legalzoom.com/contact-us,hand: site search (contact page with subscription cancel steps)
 Xfinity,https://www.xfinity.com/cancel,hand: site search
 Spectrum,https://www.spectrum.net/support/manage-account/cancel-spectrum-service,"seed, unconfirmed"
 AT&T Internet,https://www.att.com/support/article/my-account/KM1009500/,hand: site search
 Verizon Fios,https://www.verizon.com/support/residential/account/manage-service/cancel,hand: site search
 Cox,https://www.cox.com/residential/support/billing-and-account/cancel-services.html,finder cdx score 15
-DISH,https://www.dish.com/?q=My+name+is+KAY+ESPE+and+I+need+to+cancel+my+account+with+Sling.+A+neighbor+helped+me+get+an+account+and+I+tried+to+cancel+my+account+after+my+first+payment+and+it+didn%27t+cancel.+I%27m+an+older+person+and+I+have+trouble+doing+things+like+this.+I+can+not+afford+to+pay+for+this+account.+Can+you+help+me.&context=help,finder cdx score 6
+DISH,https://support.dish.com/content/mydish/us/en/support/cancel-my-service.html,hand: site search
 ADT,https://help.adt.com/cancel-your-account,hand: site search
-SimpliSafe,https://support.simplisafe.com/conversations/monitoring-service/how-to-get-my-subscription-cancelled/6515ef71635a8c0f7c293b67,finder cdx score 18
+SimpliSafe,https://support.simplisafe.com/articles/account-billing/how-do-i-change-my-monitoring-plan,hand: site search
 Ring Protect,https://ring.com/support/articles/0p7eu/cancel-ring-plan,finder cdx score 18
 Vivint,https://support.vivint.com/article/Policy-Cancellation,hand: site search
