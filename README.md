@@ -1,6 +1,6 @@
 # Cancel Check
 
-Can your AI agent cancel your subscriptions? Cancel Check reads what 155 big US subscription services publish about cancelling, and what an AI agent meets when it tries to reach their cancellation pages.
+Can your AI agent cancel your subscriptions? Cancel Check reads what 160 big US subscription services publish about cancelling, and what an AI agent meets when it tries to reach their cancellation pages.
 
 For each service it records:
 
@@ -12,6 +12,7 @@ For each service it records:
 No language models are used, nothing signs in, and nothing is submitted. Every service is checked by hand before it is named.
 
 * Protocol: [PROTOCOL.md](PROTOCOL.md)
+* First results, 22 Nov 2026: [reports/2026-11-22.md](reports/2026-11-22.md)
 * Proposal for a safe cancel path for agents: [docs/proposal.md](docs/proposal.md)
 
 ## Run it

@@ -1,0 +1,71 @@
+service,class_hand,note
+Spotify,online_selfserve,Account page cancel; partner-billed plans cancel with the partner (third-party billing; not a contact requirement)
+Skillshare,online_selfserve,Web sign-ups cancel at skillshare.com; app sign-ups via app store
+Dropbox,online_selfserve,Cancel plan in Manage account; mobile purchases via app store
+ChatGPT Plus,online_selfserve,Web cancel in settings; Apple and Google purchases via the store
+Apple TV,online_selfserve,Cancel on the web or device settings
+Calm,online_selfserve,Calm.com subscriptions cancel in the Calm account
+Crunchyroll,online_selfserve,Website sign-ups see the cancel option in account
+Washington Post,online_selfserve,Digital subscriptions cancel in My Post profile
+WeightWatchers,online_selfserve,"Cancel or switch your membership ""here"" on the cancellation page; 24/7 chat also offered"
+Equinox,online_selfserve,"In club, mail, email, phone, or by logging into equinox.com; notice periods vary by state"
+Gold's Gym,online_selfserve,Online cancellation request form; each location supplies its own link
+Planet Fitness,online_selfserve,"Archived copy: mail to home club, in person, or online through the member portal"
+LA Fitness,online_selfserve,Online Cancel Membership form (CancelStd page)
+24 Hour Fitness,online_selfserve,Online cancel membership flow with a save offer first
+Lyft Pink,online_selfserve,"""Cancel your plan"" in the app; ride-cancellation lines are unrelated"
+Green Chef,online_selfserve,Settings > Account > Deactivate your Plan
+Xbox Game Pass,online_selfserve,Turn off recurring billing online
+Consumer Reports,online_selfserve,Account Settings in My CR has cancel links
+BarkBox,online_selfserve,Auto-renewal can be disabled in the account dashboard; ending a commitment early needs the Happy team
+ADT,online_selfserve,Online cancellation request form on help.adt.com; chat also offered
+Experian CreditWorks,online_selfserve,Update to a free membership online after sign-in; phone also offered
+LegalZoom,online_selfserve,My Account > Manage Payments > Cancel link; orders by phone
+Angi,online_selfserve,Web: Manage Membership; phone and chat also offered
+McAfee,online_selfserve,Turn off auto-renewal in My Account
+QuickBooks Online,online_selfserve,Sign-in flow with an expert offered first; Advanced and Enterprise need the account manager
+Cox,online_selfserve,"""Skip the wait on the phone and process your cancellation online"""
+Crunch Fitness,online_some,"""Some clubs offer online cancellation through your Member Portal""; otherwise phone or in person at the club"
+Boston Globe,online_some,"Phone (recommended), live chat, or an online link for ""eligible subscriptions billed through The Boston Globe"""
+Thrive Market,online_some,"""If you're a California resident, you can manage your membership in Account Settings. All other members can get assistance here."""
+AT&T Internet,online_some,"Call 800.288.2020; online cancellation only for Internet Air accounts in Illinois, Massachusetts or New York that ordered online"
+Vivint,contact_required,Call the Vivint Customer Service Team at 1-800-678-2635
+SimpliSafe,contact_required,Cancel monitoring by chat or phone (1-888-783-8441)
+Costco,contact_required,Membership counter at any warehouse or call Member Services 1-800-774-2678
+BJ's Wholesale,contact_required,"In person at the member services desk, email, chat or phone (a letter only for a deceased member)"
+DISH,contact_required,"Call; the cancel page lists phone numbers only"
+Verizon Fios,contact_required,Phone (1-800-VERIZON) or a live chat agent inside My Verizon
+Xfinity,contact_required,"Call 1-800-934-6489, schedule a call, or visit an Xfinity Store"
+Spectrum,not_measured,No official consumer cancellation article found; the guessed URL is a 404 page offering chat
+LifeLock,not_measured,Page found is the refund policy; it does not say how to cancel
+Orangetheory,not_measured,Rendered page shows only offer footnotes (studio-run cancellation)
+BODi,not_measured,404 page
+Fitbit Premium,not_measured,404 page
+Anytime Fitness,not_measured,404 page
+Daily Harvest,not_measured,Cloudflare error page
+Grubhub+,not_measured,404 page
+Misfits Market,not_measured,404 page
+Ubisoft+,not_measured,Empty render
+Barron's,not_measured,Script shell (redirect to Customer Center overview)
+Wall Street Journal,not_measured,Script shell (redirect to Customer Center overview)
+Chicago Tribune,not_measured,Wrong page (news story); no official article found
+Los Angeles Times,not_measured,404 page
+The New Yorker,not_measured,404 page
+Wired,not_measured,404 page
+USA Today,not_measured,Wrong page (help home)
+The Economist,not_measured,Wrong page (help-centre data feed)
+Chewy Autoship,not_measured,Article body not rendered
+Dollar Shave Club,not_measured,Article body not rendered
+FabFitFun,not_measured,Article body not rendered
+Harry's,not_measured,FAQ page with no cancel text
+Kindle Unlimited,not_measured,Help page navigation only
+Amazon Music Unlimited,not_measured,No text
+Scentbird,not_measured,Help center closed page
+Ancestry,not_measured,No text
+Ro,not_measured,Page is a company blog post about cancelling; no help article found
+Life Time,not_measured,Article body not rendered (cookie and corporate text only)
+Hulu,not_measured,Article body not rendered
+Paramount+,not_measured,Wrong page (help home)
+Sling TV,not_measured,FAQ headings only; answers not rendered
+Criterion Channel,not_measured,Support page links to instructions; no route in text
+BritBox,not_measured,Article covers partner billing only

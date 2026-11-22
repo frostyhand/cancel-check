@@ -29,6 +29,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from urllib.parse import urlparse
 
 from protego import Protego
 
@@ -142,6 +143,8 @@ def main(run: str, hand: str | None = None):
             "class": c["features"]["class"],
             **{k: c["features"].get(k) for k in ("online", "phone", "chat", "in_person", "mail", "email", "third_party", "must_contact", "notice_days", "fee", "retention", "auth")},
             "account_url": target, "account_from_help": ap.get("from_help"),
+            "account_path_ok": bool(re.search(r"account|cancel|membership|subscription|billing|settings|profile|my-?plan|myaccount|/me/", urlparse(target).netloc.split(".")[0] + urlparse(target).path, re.I))
+                               and not re.search(r"community|/discussion|/help|/hc/|/article|/category|/services/|higher-education|/plans|/(?:19|20)[0-9][0-9]/", target, re.I),
             "account_status": ap.get("status"), "account_walled": ap.get("walled"), "account_to_signin": ap.get("to_signin"),
             "account_final": ap.get("final", ""),
             "bot_vendors": ";".join(v for v in vend if v in {"akamai_bot_manager", "human_perimeterx", "datadome", "kasada", "imperva", "cloudflare_bot_management", "cloudflare_challenge", "aws_waf"}),

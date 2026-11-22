@@ -17,7 +17,7 @@ The FTC's 2024 "click to cancel" amendments to the Negative Option Rule were vac
 
 ## Panel
 
-155 US consumer subscriptions in 14 categories (video, audio, wellness apps, news, software, dating, gaming, fitness and gyms, food and delivery memberships, retail memberships and boxes, education, services, telecom, home security). The list is in [`data/panel.csv`](data/panel.csv). It was chosen by hand for reach and for the categories regulators and consumer groups name most often in cancellation complaints. It is not a random sample, so results describe these services, not all US subscriptions.
+160 US consumer subscriptions in 14 categories (video, audio, wellness apps, news, software, dating, gaming, fitness and gyms, food and delivery memberships, retail memberships and boxes, education, services, telecom, home security). The list is in [`data/panel.csv`](data/panel.csv). It was chosen by hand for reach and for the categories regulators and consumer groups name most often in cancellation complaints. It is not a random sample, so results describe these services, not all US subscriptions.
 
 ## Method
 
@@ -34,7 +34,7 @@ The FTC's 2024 "click to cancel" amendments to the Negative Option Rule were vac
 
 Subscriptions billed through Apple, Google, Roku, Amazon or a carrier must be cancelled with that company. That is recorded separately (`third_party`) and does not count as a contact requirement.
 
-**Hand check.** Every service is checked by hand against its article before any service is named, and the hand class overrides the rule class ([`data/hand-check.csv`](data/hand-check.csv)). Agreement between the rules and the hand check is reported.
+**Hand check.** Every service the rules do not code as online self-serve is read by hand against its article, as is a random sample of 25 that they do; no service is named before that. The hand class overrides the rule class ([`data/hand-check.csv`](data/hand-check.csv)). In edition 1, 70 services were read by hand and the random sample agreed with the rules in 25 of 25. Terms flagged as having an AI agent rule are also read by hand before they are named.
 
 **Account page probe.** The first link in the article that points into the service's own account or cancellation pages (or `/account` if there is none) is fetched once, without signing in, with a declared research user agent. Recorded: final URL after redirects, whether it is a sign-in page, whether a bot challenge or block is served, and which bot management vendors (Akamai Bot Manager, HUMAN/PerimeterX, DataDome, Kasada, Imperva, Cloudflare Bot Management, AWS WAF) or CAPTCHA scripts (reCAPTCHA, hCaptcha, Cloudflare Turnstile, Arkose) the response loads, from cookies, headers and markup. A vendor's presence means the page can tell agents from people and stop them. It does not mean every agent is stopped.
 

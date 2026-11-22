@@ -53,7 +53,7 @@ def main(run: str):
     print(f"- Third-party billing caveat (Apple, Google, Roku, carrier, partner): {pct(sum(b(r['third_party']) for r in m), len(m))}\n")
 
     print("## What an agent meets at the account page (no sign-in)\n")
-    probed = [r for r in rows if r["account_status"]]
+    probed = [r for r in rows if r["account_status"] and b(r.get("account_path_ok"))]
     print(f"Account or cancellation page fetched: {len(probed)} (link taken from the help article for {sum(b(r['account_from_help']) for r in probed)}).\n")
     print(f"- Sent to a sign-in page: {pct(sum(b(r['account_to_signin']) for r in probed), len(probed))}")
     print(f"- Bot challenge or block served to an honest, declared client: {pct(sum(b(r['account_walled']) for r in probed), len(probed))}")
@@ -65,8 +65,12 @@ def main(run: str):
     print(f"- CAPTCHA script detected: {pct(len(cv), len(probed))}\n")
 
     print("## Rules for agents\n")
-    blocked = [r for r in rows if r["robots_blocks_user_agents_on_account"]]
-    print(f"- robots.txt disallows at least one user-triggered agent token on the account path: {pct(len(blocked), len(rows))}")
+    acct = [r for r in rows if b(r.get("account_path_ok"))]
+    print(f"Account or cancellation URL known for {len(acct)} services.\n")
+    blocked = [r for r in acct if r["robots_blocks_user_agents_on_account"]]
+    print(f"- robots.txt disallows at least one user-triggered agent token on the account path: {pct(len(blocked), len(acct))}")
+    allfive = [r for r in blocked if len(r["robots_blocks_user_agents_on_account"].split(";")) == 5]
+    print(f"  - all five tokens: {pct(len(allfive), len(acct))}")
     tc = Counter(t for r in blocked for t in r["robots_blocks_user_agents_on_account"].split(";"))
     print("  - " + ", ".join(f"{k} {n}" for k, n in tc.most_common()))
     print(f"- robots.txt names a user-triggered agent token: {pct(sum(b(r['robots_names_user_agent']) for r in rows), len(rows))}")
