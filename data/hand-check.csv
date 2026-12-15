@@ -69,3 +69,6 @@ Paramount+,not_measured,Wrong page (help home)
 Sling TV,not_measured,FAQ headings only; answers not rendered
 Criterion Channel,not_measured,Support page links to instructions; no route in text
 BritBox,not_measured,Article covers partner billing only
+Canva,online_selfserve,"Billing: Cancel plan; on Business and Enterprise plans only an owner or admin can cancel (a role inside the account, not a contact requirement). Hand check 15 Dec 2026, archived copy 11 Dec 2026"
+Financial Times,not_measured,"15 Dec 2026: old article URL returns 404 (help centre moved to financialtimes.my.site.com/article/how-do-i-cancel-my-subscription); edition 1 said cancel online in My Account. Re-measure from the new URL next run"
+Blue Apron,not_measured,"15 Dec 2026: help article returns 403 to the honest client and no archived copy was read; edition 1 coded online self-serve"

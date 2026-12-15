@@ -13,6 +13,7 @@ No language models are used, nothing signs in, and nothing is submitted. Every s
 
 * Protocol: [PROTOCOL.md](PROTOCOL.md)
 * First results, 22 Nov 2026: [reports/2026-11-22.md](reports/2026-11-22.md)
+* December update, 15 Dec 2026: [reports/2026-12-15.md](reports/2026-12-15.md)
 * Proposal for a safe cancel path for agents: [docs/proposal.md](docs/proposal.md)
 
 ## Run it
@@ -30,4 +31,4 @@ Code: Apache 2.0. Data: CC BY 4.0.
 
 ## Author
 
-Tejaswi Suresh, RankSaga Ltd.
+Tejaswi Naidu, RankSaga Ltd.
